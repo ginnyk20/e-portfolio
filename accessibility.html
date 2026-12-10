@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility | Jahnavi Kolli</title>
+<meta name="claude:search" content="A multi-page professional e-portfolio website with a homepage, resume, cover letter, philosophy statement, achievements, work samples, and a curated resource list. Visitors move between pages with a top navigation bar and browse research posters, a photo gallery, and a swipeable image carousel. Clean editorial look with serif headings and teal accents, similar to a personal portfolio or CV site.">
+<meta name="description" content="Accessibility statement for Jahnavi Kolli's portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Jahnavi <span>Kolli</span></a>
+    <nav aria-label="Main"><ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="cover-letter.html">Cover Letter</a></li>
+<li><a href="philosophy.html">Philosophy</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+<li><a href="work.html">Work</a></li>
+<li><a href="bibliography.html">Resources</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main"><div class="wrap">
+
+<div class="page-head">
+  <h1>Accessibility</h1>
+  <p class="lede">I built this site to be usable by as many people as possible, including people who use screen readers, keyboards, or zoom.</p>
+</div>
+<article class="prose">
+<h2>What this site does</h2>
+<ul>
+  <li><strong>Image descriptions:</strong> every meaningful image has descriptive alt text that screen readers read aloud.</li>
+  <li><strong>Text alternatives:</strong> the NPi research poster has a full text version, including its results table, and both case report figures have written captions.</li>
+  <li><strong>Keyboard access:</strong> every link, button, and carousel control works with a keyboard alone, with a visible focus outline. A &ldquo;Skip to content&rdquo; link appears first on every page.</li>
+  <li><strong>Readable text:</strong> text meets WCAG 2.2 AA color-contrast standards, including text over photos.</li>
+  <li><strong>Zoom and small screens:</strong> pages reflow without sideways scrolling at up to 400% zoom and on phones.</li>
+  <li><strong>Motion:</strong> scrolling animation turns off for visitors who set &ldquo;reduce motion&rdquo; on their device.</li>
+  <li><strong>Clear structure:</strong> each page uses headings in order, links describe where they go, and abbreviations are spelled out on first use.</li>
+  <li><strong>Documents:</strong> the cover letter PDF is tagged for screen readers, and its full text is also on the Cover Letter page.</li>
+</ul>
+<h2>How I tested it</h2>
+<p>I checked every page with the axe-core automated accessibility checker against WCAG 2.2 AA (no issues found), tested keyboard-only navigation, measured text contrast over photos, and checked layouts at 400% zoom and on a phone screen. Last reviewed December 2026.</p>
+<h2>Credits</h2>
+<p>All photography in the Creative work section is my own. Sculptures shown in the BRA Day photos are by the event&rsquo;s participating artists. Research co-authors are listed with each project. Site design and drafting were assisted by Claude (Anthropic AI); all content was reviewed and revised by me.</p>
+<h2>Report a problem</h2>
+<p>If anything on this site is hard to use, please email me at <a href="mailto:jak639@pitt.edu">jak639@pitt.edu</a> (jak639@pitt.edu) and I&rsquo;ll fix it.</p>
+</article>
+
+</div></main>
+<footer class="site-footer"><div class="wrap">
+  <p>&copy; 2026 Jahnavi Kolli &middot; Contact: <a href="mailto:jak639@pitt.edu">jak639@pitt.edu</a> &middot; <a href="https://www.linkedin.com/in/jahnavikollii">LinkedIn</a></p>
+  <p>Site design and drafting assisted by Claude (Anthropic AI); all content reviewed and revised by me. &middot; <a href="accessibility.html">Accessibility</a></p>
+</div></footer>
+<script src="script.js" defer></script>
+</body>
+</html>
